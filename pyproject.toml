@@ -1,0 +1,13 @@
+[project]
+name = "pytoh-dsa"
+version = "0.1.0"
+description = "This is the Python DSA project"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=6.29.5",
+    "ipython>=9.2.0",
+    "jupyterlab>=4.4.3",
+    "notebook>=7.4.3",
+    "pip>=25.1.1",
+]
